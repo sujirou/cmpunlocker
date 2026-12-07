@@ -18,7 +18,7 @@
   </tr>
 </table>
 
-**[Join our Discord community](https://discord.gg/CdHSakKSFv)** for support and discussions.
+ANIMOOL!
 <img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/d9784bbe-60da-4681-b031-90ea35d2748d" />
 
 ---
